@@ -1,8 +1,8 @@
 {
-  "image": "ghcr.io/asansftco/backend:263b64a52dfe",
-  "tag": "263b64a52dfe",
-  "previous_tag": "8ea51aafb714",
-  "commit": "263b64a52dfe15b72d883764771f1c4cd860f590",
+  "image": "ghcr.io/asansftco/backend:35d1e7bd2f2a",
+  "tag": "35d1e7bd2f2a",
+  "previous_tag": "263b64a52dfe",
+  "commit": "35d1e7bd2f2a6d853d7cd8565ec5dafda9b80188",
   "migration": "none",
-  "created": "2026-12-18T09:24:52Z"
+  "created": "2026-12-19T07:42:19Z"
 }
